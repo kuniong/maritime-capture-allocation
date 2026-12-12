@@ -1,0 +1,133 @@
+{
+  "verification_date": "2026-11-09",
+  "package_version": "1.0.0",
+  "python": "3.14.7",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "dependencies": {
+    "numpy": "2.4.1",
+    "scipy": "1.17.0",
+    "matplotlib": "3.10.8",
+    "tzdata": "2025.3"
+  },
+  "engine_sha256": "df8cea6f2bf6790240a857e24216f5a7af0ad7337487c9f9ced014c9c27eb260",
+  "from_scratch": {
+    "ok": true,
+    "runs": 242,
+    "expected_runs": 242,
+    "status_counts": {
+      "INFEASIBLE": 52,
+      "OPTIMAL": 190
+    },
+    "schedules_replayed": 190,
+    "max_scaled_violation": 4.501998773573315e-11,
+    "largest_objective_difference": 0.0,
+    "tolerance": 1e-06,
+    "missing_runs": [],
+    "failures": [],
+    "cross_checks": {
+      "ok": true,
+      "counts": {
+        "ownership_witnesses": 95,
+        "periodic_checks": 32,
+        "nesting_checks": 366,
+        "floor_checks": 64
+      },
+      "failures": []
+    }
+  },
+  "tests_passed": 68,
+  "portable_wheel": {
+    "built": true,
+    "isolated_import": true,
+    "tests_passed": 68,
+    "subset": {
+      "ok": true,
+      "runs": 12,
+      "expected_runs": 12,
+      "status_counts": {
+        "OPTIMAL": 10,
+        "INFEASIBLE": 2
+      },
+      "schedules_replayed": 10,
+      "max_scaled_violation": 4.8885340220055915e-12,
+      "largest_objective_difference": 0.0,
+      "tolerance": 1e-06,
+      "missing_runs": [],
+      "failures": [],
+      "cross_checks": {
+        "ok": true,
+        "counts": {
+          "ownership_witnesses": 5,
+          "periodic_checks": 0,
+          "nesting_checks": 15,
+          "floor_checks": 0
+        },
+        "failures": []
+      }
+    },
+    "archive": {
+      "ok": true,
+      "runs": 242,
+      "expected_runs": 242,
+      "status_counts": {
+        "INFEASIBLE": 52,
+        "OPTIMAL": 190
+      },
+      "schedules_replayed": 190,
+      "max_scaled_violation": 4.501998773573315e-11,
+      "largest_objective_difference": 0.0,
+      "tolerance": 1e-06,
+      "missing_runs": [],
+      "failures": [],
+      "cross_checks": {
+        "ok": true,
+        "counts": {
+          "ownership_witnesses": 95,
+          "periodic_checks": 32,
+          "nesting_checks": 366,
+          "floor_checks": 64
+        },
+        "failures": []
+      }
+    }
+  },
+  "outputs": {
+    "figures": 7,
+    "figure_formats": [
+      "png",
+      "svg"
+    ],
+    "tables": {
+      "outcomes": 242,
+      "comparisons": 64,
+      "allocations": 900,
+      "floors": 20,
+      "design": 72,
+      "heat": 32,
+      "finite_campaign": 16,
+      "vessel_floors": 32,
+      "table05_stock": 8,
+      "table06_allocations": 8,
+      "figure3_allocations": 16,
+      "figure2_slots": 1344,
+      "timeline_intervals": 15,
+      "hub_events": 8,
+      "table02_timetable": 2,
+      "table04_reference_design": 14,
+      "heat_calendar": 2688,
+      "schedules": 6057,
+      "schedule_index": 9,
+      "analytical_checks": 15,
+      "nested_controls": 14,
+      "horizon_origin": 32,
+      "table03_emissions": 2,
+      "supplement_s01_emissions": 4,
+      "supplement_s02_process_points": 3,
+      "supplement_s03_timetable": 2,
+      "supplement_s04_service": 76,
+      "supplement_s05_heat_campaign": 48,
+      "supplement_s06_design": 72,
+      "supplement_s07_capacity_vectors": 9
+    }
+  }
+}

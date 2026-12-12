@@ -1,0 +1,189 @@
+{
+  "capture_factor": 0.3,
+  "classification": "Published annual MRV values and derived hourly capture-opportunity proxies",
+  "sources": [
+    {
+      "year": 2024,
+      "version": 254,
+      "url": "https://mrv.emsa.europa.eu/api/public-emission-report/reporting-period-document/binary/2024/254",
+      "sha256": "11f2bac0928ebeb7d381ea2716b21500c63bf64c7ce546779e45aed764a38d75",
+      "bytes": 9475781
+    },
+    {
+      "year": 2025,
+      "version": 84,
+      "url": "https://mrv.emsa.europa.eu/api/public-emission-report/reporting-period-document/binary/2025/84",
+      "sha256": "52f3314f3ca504800bf88da17ea93d60f7e469f2cc333472ab1dce12b3c52c40",
+      "bytes": 11906070
+    }
+  ],
+  "records": [
+    {
+      "imo": "9436214",
+      "name": "SAMSKIP INNOVATOR",
+      "year": 2024,
+      "version": 254,
+      "sheet": "2024 Full ERs",
+      "row": 5287,
+      "raw": {
+        "total_fuel_t": 4120.69,
+        "total_co2_t": 12907.24382,
+        "co2_in_ms_ports_t": 335.81,
+        "time_at_sea_h": 4271.93,
+        "ets_reported_co2_t": 6725.335
+      },
+      "annual_reported_voyage_co2_per_sea_hour": 2.942799582390161,
+      "capture_proxy_tco2_per_hour": 0.8828398747170483,
+      "proxy_status": "Annual voyage-average inference times operator30% claim; not measured per-voyage capture or guaranteed availability",
+      "columns": {
+        "total_fuel_t": {
+          "one_based": 24,
+          "header": "Total fuel consumption [m tonnes]"
+        },
+        "total_co2_t": {
+          "one_based": 29,
+          "header": "Total CO₂ emissions [m tonnes]"
+        },
+        "co2_in_ms_ports_t": {
+          "one_based": 34,
+          "header": "CO₂ emissions which occurred within ports under a MS jurisdiction [m tonnes]"
+        },
+        "time_at_sea_h": {
+          "one_based": 71,
+          "header": "Time spent at sea [hours]"
+        },
+        "ets_reported_co2_t": {
+          "one_based": 38,
+          "header": "CO2 emissions to be reported under Directive 2003/87/EC [m tonnes]"
+        }
+      }
+    },
+    {
+      "imo": "9436290",
+      "name": "SAMSKIP ENDEAVOUR",
+      "year": 2024,
+      "version": 254,
+      "sheet": "2024 Full ERs",
+      "row": 5294,
+      "raw": {
+        "total_fuel_t": 5663.99,
+        "total_co2_t": 17709.2145,
+        "co2_in_ms_ports_t": 885.56,
+        "time_at_sea_h": 4898.01,
+        "ets_reported_co2_t": 17255.76
+      },
+      "annual_reported_voyage_co2_per_sea_hour": 3.4347938244307374,
+      "capture_proxy_tco2_per_hour": 1.0304381473292212,
+      "proxy_status": "Annual voyage-average inference times operator30% claim; not measured per-voyage capture or guaranteed availability",
+      "columns": {
+        "total_fuel_t": {
+          "one_based": 24,
+          "header": "Total fuel consumption [m tonnes]"
+        },
+        "total_co2_t": {
+          "one_based": 29,
+          "header": "Total CO₂ emissions [m tonnes]"
+        },
+        "co2_in_ms_ports_t": {
+          "one_based": 34,
+          "header": "CO₂ emissions which occurred within ports under a MS jurisdiction [m tonnes]"
+        },
+        "time_at_sea_h": {
+          "one_based": 71,
+          "header": "Time spent at sea [hours]"
+        },
+        "ets_reported_co2_t": {
+          "one_based": 38,
+          "header": "CO2 emissions to be reported under Directive 2003/87/EC [m tonnes]"
+        }
+      }
+    },
+    {
+      "imo": "9436214",
+      "name": "SAMSKIP INNOVATOR",
+      "year": 2025,
+      "version": 84,
+      "sheet": "2025 Full ERs",
+      "row": 6922,
+      "raw": {
+        "total_fuel_t": 4117.73,
+        "total_co2_t": 12892.57262,
+        "co2_in_ms_ports_t": 444.68872,
+        "time_at_sea_h": 4212.14,
+        "ets_reported_co2_t": 1287.3456
+      },
+      "annual_reported_voyage_co2_per_sea_hour": 2.955239830584928,
+      "capture_proxy_tco2_per_hour": 0.8865719491754784,
+      "proxy_status": "Annual voyage-average inference times operator30% claim; not measured per-voyage capture or guaranteed availability",
+      "columns": {
+        "total_fuel_t": {
+          "one_based": 24,
+          "header": "Total fuel consumption [m tonnes]"
+        },
+        "total_co2_t": {
+          "one_based": 29,
+          "header": "Total CO₂ emissions [m tonnes]"
+        },
+        "co2_in_ms_ports_t": {
+          "one_based": 34,
+          "header": "CO₂ emissions which occurred within ports under a MS jurisdiction [m tonnes]"
+        },
+        "time_at_sea_h": {
+          "one_based": 71,
+          "header": "Time spent at sea [hours]"
+        },
+        "ets_reported_co2_t": {
+          "one_based": 38,
+          "header": "CO2 emissions to be reported under Directive 2003/87/EC [m tonnes]"
+        }
+      }
+    },
+    {
+      "imo": "9436290",
+      "name": "SAMSKIP ENDEAVOUR",
+      "year": 2025,
+      "version": 84,
+      "sheet": "2025 Full ERs",
+      "row": 6929,
+      "raw": {
+        "total_fuel_t": 5357.8,
+        "total_co2_t": 16705.15256,
+        "co2_in_ms_ports_t": 811.96024,
+        "time_at_sea_h": 4643.6,
+        "ets_reported_co2_t": 2657.0377
+      },
+      "annual_reported_voyage_co2_per_sea_hour": 3.4226014988371083,
+      "capture_proxy_tco2_per_hour": 1.0267804496511324,
+      "proxy_status": "Annual voyage-average inference times operator30% claim; not measured per-voyage capture or guaranteed availability",
+      "columns": {
+        "total_fuel_t": {
+          "one_based": 24,
+          "header": "Total fuel consumption [m tonnes]"
+        },
+        "total_co2_t": {
+          "one_based": 29,
+          "header": "Total CO₂ emissions [m tonnes]"
+        },
+        "co2_in_ms_ports_t": {
+          "one_based": 34,
+          "header": "CO₂ emissions which occurred within ports under a MS jurisdiction [m tonnes]"
+        },
+        "time_at_sea_h": {
+          "one_based": 71,
+          "header": "Time spent at sea [hours]"
+        },
+        "ets_reported_co2_t": {
+          "one_based": 38,
+          "header": "CO2 emissions to be reported under Directive 2003/87/EC [m tonnes]"
+        }
+      }
+    }
+  ],
+  "formula": "capture_factor*((total_co2_t-co2_in_ms_ports_t)/time_at_sea_h)",
+  "operator_claim_source": {
+    "url": "https://www.samskip.com/samskip-expands-sustainability-innovations-with-carbon-capture-utilization-ccu-system/",
+    "date": "2023-03-23",
+    "claim_fraction": 0.3
+  },
+  "interpretation": "Annual-average planning proxy; not a voyage exhaust measurement or guaranteed capture availability"
+}

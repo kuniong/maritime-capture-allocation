@@ -1,0 +1,5 @@
+# Versions used for the recorded local verification (Python 3.14).
+numpy==2.4.1
+scipy==1.17.0
+matplotlib==3.10.8
+tzdata==2025.3

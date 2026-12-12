@@ -1,0 +1,448 @@
+{
+  "classification": "Derived complete-voyage interval inputs for bounded capture campaigns",
+  "source": {
+    "url": "https://www.samskip.com/wp-content/uploads/2025/03/schedule-12.pdf",
+    "date": "2025-03-20",
+    "sha256": "98c7d19fe5b59a9bea73a514dc609c353307dfb7acc72cd86ecfc4458d7fc571",
+    "classification": "Published planned calls, not executed movements"
+  },
+  "absolute_target_tco2": 85.84024517536932,
+  "expanded_opportunity_for_share_tco2": 263.3894854630393,
+  "campaigns": {
+    "four_trip": {
+      "parameters": {
+        "n_vessels": 2,
+        "T": 960,
+        "dt_hours": 0.25,
+        "q": 0.05137400946609272,
+        "delay_steps": 24,
+        "vessel_lean_cap": [
+          475.0,
+          475.0
+        ],
+        "vessel_rich_cap": [
+          475.0,
+          475.0
+        ],
+        "vessel_mass_cap": [
+          475.0,
+          475.0
+        ],
+        "stock": 1000000.0,
+        "regen_cap": 1000000.0,
+        "shore_lean_cap": 1000000.0,
+        "shore_rich_cap": 1000000.0,
+        "exchange_cap": 1000000.0,
+        "loss_fraction": 0.0,
+        "costs": {
+          "stock": 0.0,
+          "regen_capacity": 0.0,
+          "shore_lean_capacity": 0.0,
+          "shore_rich_capacity": 0.0,
+          "exchange_capacity": 0.0,
+          "capture": 0.0,
+          "regen": 0.0,
+          "loading": 0.0,
+          "unloading": 0.0,
+          "holding": 1.0,
+          "makeup": 0.0,
+          "disposal": 0.0
+        },
+        "campaign_clean": true,
+        "heat_gj_per_tco2": 4.0
+      },
+      "exchange_slot_runs": [
+        [
+          [
+            134,
+            204
+          ],
+          [
+            380,
+            452
+          ],
+          [
+            606,
+            656
+          ],
+          [
+            806,
+            872
+          ]
+        ],
+        [
+          [
+            86,
+            196
+          ],
+          [
+            716,
+            868
+          ]
+        ]
+      ],
+      "capture_slot_runs": [
+        [
+          [
+            204,
+            273
+          ],
+          [
+            312,
+            380
+          ],
+          [
+            452,
+            510
+          ],
+          [
+            550,
+            606
+          ],
+          [
+            656,
+            702
+          ],
+          [
+            750,
+            806
+          ]
+        ],
+        [
+          [
+            196,
+            356
+          ],
+          [
+            464,
+            496
+          ],
+          [
+            544,
+            716
+          ]
+        ]
+      ],
+      "trips": [
+        {
+          "vessel": "SAMSKIP INNOVATOR",
+          "planned_exposure_h": 34.25,
+          "proxy_capture_tco2": 30.237265709058903,
+          "capture_slot_runs": [
+            [
+              204,
+              273
+            ],
+            [
+              312,
+              380
+            ]
+          ],
+          "unwrapped_departure_h": 51.0,
+          "unwrapped_arrival_h": 95.0
+        },
+        {
+          "vessel": "SAMSKIP INNOVATOR",
+          "planned_exposure_h": 28.5,
+          "proxy_capture_tco2": 25.160936429435875,
+          "capture_slot_runs": [
+            [
+              452,
+              510
+            ],
+            [
+              550,
+              606
+            ]
+          ],
+          "unwrapped_departure_h": 113.0,
+          "unwrapped_arrival_h": 151.5
+        },
+        {
+          "vessel": "SAMSKIP INNOVATOR",
+          "planned_exposure_h": 25.5,
+          "proxy_capture_tco2": 22.51241680528473,
+          "capture_slot_runs": [
+            [
+              656,
+              702
+            ],
+            [
+              750,
+              806
+            ]
+          ],
+          "unwrapped_departure_h": 164.0,
+          "unwrapped_arrival_h": 201.5
+        },
+        {
+          "vessel": "SAMSKIP ENDEAVOUR",
+          "planned_exposure_h": 91.0,
+          "proxy_capture_tco2": 93.76987140695913,
+          "capture_slot_runs": [
+            [
+              196,
+              356
+            ],
+            [
+              464,
+              496
+            ],
+            [
+              544,
+              716
+            ]
+          ],
+          "unwrapped_departure_h": 49.0,
+          "unwrapped_arrival_h": 179.0
+        }
+      ],
+      "clock": "Common unzoned source clocks; remote clocks use the same axis",
+      "source_clock_start": "2025-03-20T00:00:00",
+      "source_clock_end": "2025-03-30T00:00:00",
+      "utc_start": null,
+      "utc_end": null
+    },
+    "five_trip": {
+      "parameters": {
+        "n_vessels": 2,
+        "T": 1540,
+        "dt_hours": 0.25,
+        "q": 0.05137400946609272,
+        "delay_steps": 24,
+        "vessel_lean_cap": [
+          475.0,
+          475.0
+        ],
+        "vessel_rich_cap": [
+          475.0,
+          475.0
+        ],
+        "vessel_mass_cap": [
+          475.0,
+          475.0
+        ],
+        "stock": 1000000.0,
+        "regen_cap": 1000000.0,
+        "shore_lean_cap": 1000000.0,
+        "shore_rich_cap": 1000000.0,
+        "exchange_cap": 1000000.0,
+        "loss_fraction": 0.0,
+        "costs": {
+          "stock": 0.0,
+          "regen_capacity": 0.0,
+          "shore_lean_capacity": 0.0,
+          "shore_rich_capacity": 0.0,
+          "exchange_capacity": 0.0,
+          "capture": 0.0,
+          "regen": 0.0,
+          "loading": 0.0,
+          "unloading": 0.0,
+          "holding": 1.0,
+          "makeup": 0.0,
+          "disposal": 0.0
+        },
+        "campaign_clean": true,
+        "heat_gj_per_tco2": 4.0
+      },
+      "exchange_slot_runs": [
+        [
+          [
+            134,
+            204
+          ],
+          [
+            380,
+            452
+          ],
+          [
+            606,
+            656
+          ],
+          [
+            806,
+            872
+          ]
+        ],
+        [
+          [
+            86,
+            196
+          ],
+          [
+            716,
+            868
+          ],
+          [
+            1384,
+            1536
+          ]
+        ]
+      ],
+      "capture_slot_runs": [
+        [
+          [
+            204,
+            277
+          ],
+          [
+            316,
+            380
+          ],
+          [
+            452,
+            514
+          ],
+          [
+            554,
+            606
+          ],
+          [
+            656,
+            706
+          ],
+          [
+            754,
+            806
+          ]
+        ],
+        [
+          [
+            196,
+            360
+          ],
+          [
+            468,
+            500
+          ],
+          [
+            548,
+            716
+          ],
+          [
+            868,
+            1024
+          ],
+          [
+            1136,
+            1168
+          ],
+          [
+            1216,
+            1384
+          ]
+        ]
+      ],
+      "trips": [
+        {
+          "vessel": "SAMSKIP INNOVATOR",
+          "planned_exposure_h": 34.25,
+          "proxy_capture_tco2": 30.237265709058903,
+          "departure_utc": "2025-03-22T02:00:00+00:00",
+          "arrival_utc": "2025-03-23T22:00:00+00:00",
+          "capture_slot_runs": [
+            [
+              204,
+              277
+            ],
+            [
+              316,
+              380
+            ]
+          ],
+          "unwrapped_departure_h": 51.0,
+          "unwrapped_arrival_h": 95.0
+        },
+        {
+          "vessel": "SAMSKIP INNOVATOR",
+          "planned_exposure_h": 28.5,
+          "proxy_capture_tco2": 25.160936429435875,
+          "departure_utc": "2025-03-24T16:00:00+00:00",
+          "arrival_utc": "2025-03-26T06:30:00+00:00",
+          "capture_slot_runs": [
+            [
+              452,
+              514
+            ],
+            [
+              554,
+              606
+            ]
+          ],
+          "unwrapped_departure_h": 113.0,
+          "unwrapped_arrival_h": 151.5
+        },
+        {
+          "vessel": "SAMSKIP INNOVATOR",
+          "planned_exposure_h": 25.5,
+          "proxy_capture_tco2": 22.51241680528473,
+          "departure_utc": "2025-03-26T19:00:00+00:00",
+          "arrival_utc": "2025-03-28T08:30:00+00:00",
+          "capture_slot_runs": [
+            [
+              656,
+              706
+            ],
+            [
+              754,
+              806
+            ]
+          ],
+          "unwrapped_departure_h": 164.0,
+          "unwrapped_arrival_h": 201.5
+        },
+        {
+          "vessel": "SAMSKIP ENDEAVOUR",
+          "planned_exposure_h": 91.0,
+          "proxy_capture_tco2": 93.76987140695913,
+          "departure_utc": "2025-03-22T00:00:00+00:00",
+          "arrival_utc": "2025-03-27T10:00:00+00:00",
+          "capture_slot_runs": [
+            [
+              196,
+              360
+            ],
+            [
+              468,
+              500
+            ],
+            [
+              548,
+              716
+            ]
+          ],
+          "unwrapped_departure_h": 49.0,
+          "unwrapped_arrival_h": 179.0
+        },
+        {
+          "vessel": "SAMSKIP ENDEAVOUR",
+          "planned_exposure_h": 89.0,
+          "proxy_capture_tco2": 91.70899511230068,
+          "departure_utc": "2025-03-29T00:00:00+00:00",
+          "arrival_utc": "2025-04-03T09:00:00+00:00",
+          "capture_slot_runs": [
+            [
+              868,
+              1024
+            ],
+            [
+              1136,
+              1168
+            ],
+            [
+              1216,
+              1384
+            ]
+          ],
+          "unwrapped_departure_h": 217.0,
+          "unwrapped_arrival_h": 346.0
+        }
+      ],
+      "clock": "Local civil Amsterdam/London/Dublin clocks converted to UTC; DST included",
+      "source_clock_start": "2025-03-20T00:00:00",
+      "source_clock_end": "2025-04-05T02:00:00",
+      "utc_start": "2025-03-19T23:00:00+00:00",
+      "utc_end": "2025-04-05T00:00:00+00:00"
+    }
+  }
+}

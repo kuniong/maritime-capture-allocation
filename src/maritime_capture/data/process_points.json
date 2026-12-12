@@ -1,0 +1,98 @@
+{
+  "classification": "Paired land-based aqueous-MEA experiment inputs and derived reference-lean working capacity",
+  "capacity_conversion": {
+    "formula": "q = gamma*(alpha_rich-alpha_lean)/(1+gamma*alpha_lean), gamma=w*M_CO2/M_MEA",
+    "w_co2_free_aqueous_mea": 0.3,
+    "M_CO2_g_per_mol": 44.0095,
+    "M_MEA_g_per_mol": 61.08,
+    "gamma": 0.2161566797642436,
+    "points": [
+      {
+        "label": "Jiangyou nominal",
+        "source_id": "JIANGYOU_2020",
+        "alpha_lean": 0.24,
+        "alpha_rich": 0.49,
+        "capture_percent": 91.0,
+        "temperature_C": 114.5,
+        "lean_flow_t_per_h": null,
+        "specific_heat_GJ_per_tco2": 4.0,
+        "derived_q_t_additionalco2_per_t_referencelean": 0.05137400946609272,
+        "derived_t_referencelean_per_t_additionalco2": 19.465095490746318,
+        "derived_t_grossrich_per_t_additionalco2": 20.465095490746318
+      },
+      {
+        "label": "TCM baseline",
+        "source_id": "TCM_MEA2015",
+        "alpha_lean": 0.2,
+        "alpha_rich": 0.48,
+        "capture_percent": 83.4,
+        "temperature_C": 121.1,
+        "lean_flow_t_per_h": 57.4,
+        "specific_heat_GJ_per_tco2": 3.6,
+        "derived_q_t_additionalco2_per_t_referencelean": 0.05801577104536258,
+        "derived_t_referencelean_per_t_additionalco2": 17.23669240245207,
+        "derived_t_grossrich_per_t_additionalco2": 18.23669240245207
+      },
+      {
+        "label": "TCM3A4",
+        "source_id": "TCM_MEA2015",
+        "alpha_lean": 0.26,
+        "alpha_rich": 0.48,
+        "capture_percent": 68.1,
+        "temperature_C": 119.1,
+        "lean_flow_t_per_h": 59.0,
+        "specific_heat_GJ_per_tco2": 3.7,
+        "derived_q_t_additionalco2_per_t_referencelean": 0.04502408291720235,
+        "derived_t_referencelean_per_t_additionalco2": 22.210335784938998,
+        "derived_t_grossrich_per_t_additionalco2": 23.210335784938998
+      }
+    ]
+  },
+  "sources": [
+    {
+      "id": "JIANGYOU_2020",
+      "doi": "10.1093/ce/zkaa002",
+      "url": "https://academic.oup.com/ce/article/4/2/107/5810030",
+      "kind": "peer-reviewed primary land-pilot experiment",
+      "locators": [
+        "Section2.1 chemicals",
+        "Section2.3 trial duration",
+        "Table3 our-work row"
+      ],
+      "documented": {
+        "mea_fraction_prepared": 0.3,
+        "alpha_lean_molco2_per_molmea": 0.24,
+        "alpha_rich_molco2_per_molmea": 0.49,
+        "alpha_lean_reported_variability": 0.002,
+        "alpha_rich_reported_variability": 0.005,
+        "capture_fraction": 0.91,
+        "temperature_C": 114.5,
+        "pressure_MPa": 0.15,
+        "specific_heat_GJ_per_tco2": 4.0,
+        "trial_hours": 12
+      }
+    },
+    {
+      "id": "TCM_MEA2015",
+      "doi": "10.1016/j.egypro.2017.03.1276",
+      "url": "https://tcmda.com/publication/collection-02-operational-experience-results?ch=14",
+      "kind": "primary operator-hosted experimental paper",
+      "locators": [
+        "Table7 baseline and3A3/3A4/3A7/3A8;30wt%MEA description"
+      ]
+    },
+    {
+      "id": "MOLECULAR_MASSES",
+      "urls": [
+        "https://webbook.nist.gov/cgi/cbook.cgi?ID=C124389&Units=SI",
+        "https://pubchem.ncbi.nlm.nih.gov/compound/700"
+      ],
+      "kind": "primary reference databases",
+      "documented": {
+        "M_CO2_g_per_mol": 44.0095,
+        "M_MEA_g_per_mol": 61.08
+      }
+    }
+  ],
+  "interpretation": "Prospective compatible-MEA translation; temperature, loading and duty stay paired; not the installed proprietary marine solvent"
+}

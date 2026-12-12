@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "artifact": "reference_solutions.jsonl.gz",
+  "sha256": "db29960220743452d5e417198f9a9c115099a4ad69c71e5ce763fa0a176d590c",
+  "runs": 242,
+  "status_counts": {
+    "INFEASIBLE": 52,
+    "OPTIMAL": 190
+  },
+  "units": {
+    "stock": "tonnes of reference-lean solution",
+    "capture": "tonnes of additional CO2"
+  },
+  "contents": "All statuses, primary values and available primal trajectories; input hashes exclude narrative metadata.",
+  "comparison": "Primary objectives and statuses are comparable across equivalent implementations; flow timings can differ among optimal solutions."
+}

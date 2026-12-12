@@ -1,0 +1,116 @@
+{
+  "week_hours": 168.0,
+  "dt_hours": 0.25,
+  "source": {
+    "url": "https://www.samskip.com/wp-content/uploads/2025/03/schedule-12.pdf",
+    "date": "2025-03-20",
+    "sha256": "98c7d19fe5b59a9bea73a514dc609c353307dfb7acc72cd86ecfc4458d7fc571",
+    "classification": "Published planned calls, not executed movements"
+  },
+  "vessels": [
+    {
+      "name": "SAMSKIP INNOVATOR",
+      "imo": "9436214",
+      "deadweight_t": 9500.0
+    },
+    {
+      "name": "SAMSKIP ENDEAVOUR",
+      "imo": "9436290",
+      "deadweight_t": 9500.0
+    }
+  ],
+  "fleet_source_url": "https://www.samskip.com/vessels/",
+  "anchor": "Friday00:00, fixed Rotterdam CET",
+  "clock": "UK/Irish source clocks assumed local GMT, shifted+1h to fixed CET; no DST in repeated template",
+  "hub_windows_h": [
+    [
+      [
+        9.5,
+        27.0
+      ],
+      [
+        71.0,
+        89.0
+      ],
+      [
+        127.5,
+        140.0
+      ]
+    ],
+    [
+      [
+        155.0,
+        193.0
+      ]
+    ]
+  ],
+  "remote_windows_h": [
+    [
+      [
+        45.25,
+        55.0,
+        "HUL"
+      ],
+      [
+        104.5,
+        114.5,
+        "TIL"
+      ],
+      [
+        152.5,
+        164.5,
+        "TIL"
+      ]
+    ],
+    [
+      [
+        66.0,
+        93.0,
+        "DUB"
+      ],
+      [
+        101.0,
+        113.0,
+        "WAT"
+      ]
+    ]
+  ],
+  "voyage_windows_h": [
+    [
+      [
+        27.0,
+        71.0
+      ],
+      [
+        89.0,
+        127.5
+      ],
+      [
+        140.0,
+        177.5
+      ]
+    ],
+    [
+      [
+        25.0,
+        155.0
+      ]
+    ]
+  ],
+  "exposure_h": [
+    [
+      34.25,
+      28.5,
+      25.5
+    ],
+    [
+      91.0
+    ]
+  ],
+  "assumptions": [
+    "Chosen windows repeat every168hours for both vessels",
+    "Source timezone convention is unspecified",
+    "The selected Endeavour Dublin stay is27h; the next published stay is28h",
+    "The selected Innovator departure is one hour later than the next published corresponding call"
+  ]
+}
